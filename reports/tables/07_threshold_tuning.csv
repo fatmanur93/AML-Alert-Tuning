@@ -1,0 +1,17 @@
+rule_name,threshold,customers_alerted,truly_suspicious,false_positives,precision_pct
+Many senders,4.0,41,17.0,24.0,41.5
+Many senders,5.0,40,17.0,23.0,42.5
+Many senders,6.0,35,17.0,18.0,48.6
+Many senders,7.0,30,17.0,13.0,56.7
+Many senders,8.0,28,17.0,11.0,60.7
+Many senders,10.0,21,15.0,6.0,71.4
+Rapid movement,0.5,43,20.0,23.0,46.5
+Rapid movement,0.6,40,18.0,22.0,45.0
+Rapid movement,0.7,35,15.0,20.0,42.9
+Rapid movement,0.8,26,9.0,17.0,34.6
+Rapid movement,0.9,22,6.0,16.0,27.3
+Structuring,1.0,70,25.0,45.0,35.7
+Structuring,2.0,43,25.0,18.0,58.1
+Structuring,3.0,25,25.0,0.0,100.0
+Structuring,4.0,19,19.0,0.0,100.0
+Structuring,5.0,16,16.0,0.0,100.0

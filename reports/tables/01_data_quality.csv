@@ -1,0 +1,2 @@
+total_rows,unique_transactions,duplicate_rows,missing_country,channel_wrong_case,non_positive_amounts,no_matching_customer
+117048,116648,400,250.0,300.0,0.0,0.0

@@ -1,0 +1,9 @@
+behaviour,is_suspicious,customers,alerted,alerted_pct
+structuring,1,25,25,100.0
+collector,1,20,18,90.0
+mule,1,30,14,46.7
+quiet,1,15,0,0.0
+normal_club,0,25,13,52.0
+normal_house_move,0,40,13,32.5
+normal,0,2800,7,0.3
+normal_cash_shop,0,45,0,0.0
